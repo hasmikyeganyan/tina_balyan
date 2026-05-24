@@ -25,13 +25,13 @@ const contactInfo: { icon: IconComponent; label: string; value: string; href: st
   {
     icon: Phone,
     label: "Phone",
-    value: "+1 (818) 000-0000",
-    href: "tel:+18180000000",
+    value: "+1 (818) 434-8910",
+    href: "tel:+18184348910",
   },
   {
     icon: MapPin,
     label: "Location",
-    value: "Los Angeles, CA",
+    value: "901 S Glendale Ave, Glendale, CA 91205",
     href: null,
   },
   {
@@ -84,8 +84,8 @@ export default function BookingSection() {
             className="text-base text-taupe max-w-md leading-relaxed"
             style={{ fontFamily: "var(--font-sans)" }}
           >
-            Located in Los Angeles — reach out via Instagram or phone to book
-            your appointment.
+            Located in Glendale, California — reach out via Instagram or phone
+            to schedule your appointment.
           </motion.p>
         </motion.div>
 
@@ -101,7 +101,7 @@ export default function BookingSection() {
             <div className="rounded-3xl overflow-hidden shadow-[0_20px_60px_rgba(196,149,106,0.15)] border border-rose-gold/15 h-[420px] md:h-[520px]">
               <iframe
                 title="Tina Balyan Beauty Club location"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d211192.54027516997!2d-118.60534!3d34.0522342!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2c75ddc27da13%3A0xe22fef1de0f29f46!2sLos%20Angeles%2C%20CA!5e0!3m2!1sen!2sus!4v1716580000000!5m2!1sen!2sus"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3301.8!2d-118.2551!3d34.1404!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2c11d2f3b3c3b%3A0x1!2s901+S+Glendale+Ave%2C+Glendale%2C+CA+91205!5e0!3m2!1sen!2sus!4v1716580000000!5m2!1sen!2sus"
                 width="100%"
                 height="100%"
                 style={{ border: 0, filter: "saturate(0.8) sepia(0.12)" }}
